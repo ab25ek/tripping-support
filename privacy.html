@@ -27,9 +27,22 @@
   .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
 
   header {
-    padding: 64px 0 40px;
+    padding: 52px 0 40px;
     text-align: center;
     border-bottom: 2px solid var(--ink);
+  }
+  .logo-plaque {
+    display: inline-block;
+    background: var(--ink);
+    border-radius: 14px;
+    padding: 20px 26px 16px;
+    box-shadow: 4px 4px 0 var(--gold);
+    margin-bottom: 22px;
+  }
+  .logo-plaque img {
+    display: block;
+    width: min(280px, 65vw);
+    height: auto;
   }
   .eyebrow {
     font-size: 12px;
@@ -37,13 +50,13 @@
     letter-spacing: 0.18em;
     text-transform: uppercase;
     color: var(--gold);
-    margin-bottom: 14px;
+    margin-bottom: 12px;
   }
   h1 {
     font-family: 'Instrument Serif', serif;
     font-style: italic;
     font-weight: 400;
-    font-size: clamp(38px, 7vw, 56px);
+    font-size: clamp(32px, 6vw, 48px);
     line-height: 1.05;
   }
   header p { margin-top: 14px; color: var(--muted); font-size: 16px; }
@@ -106,6 +119,9 @@
 
 <header>
   <div class="wrap">
+    <div class="logo-plaque">
+      <img src="New_Logo.svg" alt="Am I Tripping?!">
+    </div>
     <div class="eyebrow">Privacy Policy · The Fine Print, Minus the Fine</div>
     <h1>Your drama is<br>your business.</h1>
     <p>Here's exactly what Am I Tripping?! does — and doesn't do — with your information.</p>
@@ -119,59 +135,68 @@
     <section>
       <div class="sec-no">Section 01</div>
       <h2>The short version</h2>
-      <p>Am I Tripping?! has <strong>no accounts, no sign-up, no tracking, and no ads</strong>. We don't know your name, email, or phone number, and we never ask. Your cases live on your device and in your own private iCloud. The only thing that leaves your phone is the text of a case you choose to submit for a verdict — and that goes straight to our AI provider to generate the ruling, nothing more.</p>
+      <p>Am I Tripping?! has <strong>no accounts, no sign-up, no tracking, and no ads</strong>. We don't know your name, email, or phone number, and we never ask. Your cases live on your device and in your own private iCloud. The only thing that leaves your phone is the text of a case you choose to submit — and it travels through our secure relay solely to generate the judges' responses, nothing more.</p>
     </section>
 
     <section>
       <div class="sec-no">Section 02</div>
       <h2>What we collect</h2>
-      <p><strong>Case text you submit.</strong> When you ask a judge for a verdict, the text you wrote is sent to Anthropic's Claude API to generate the response. This text is not linked to your name or identity — we don't have your identity to link it to.</p>
-      <p>That's the full list. No contact details, no location, no photos, no contacts, no analytics profiles.</p>
+      <p><strong>Case text you submit.</strong> When you consult a judge, the text you wrote is sent through our relay server to our AI providers to generate the judge's reactions and verdict. This text is not linked to your name or identity — we don't have your identity to link it to.</p>
+      <p><strong>Screenshots you attach.</strong> If you add a screenshot to a case, it is converted to text once for the judges to read. The image itself is not kept by our relay or reused afterward.</p>
+      <p>That's the full list. No contact details, no location, no analytics profiles.</p>
     </section>
 
     <section>
       <div class="sec-no">Section 03</div>
-      <h2>What stays on your device</h2>
-      <ul>
-        <li><strong>Your case history and verdicts</strong> — stored locally on your iPhone.</li>
-        <li><strong>Your ticket balance</strong> — stored in your private iCloud (CloudKit), readable only by you through your Apple ID. We cannot access your private iCloud data.</li>
-      </ul>
+      <h2>Our relay server</h2>
+      <p>Requests from the app pass through a relay server we operate. It exists for one reason: to keep security credentials out of the app on your phone. The relay <strong>does not log or store the content of your cases</strong> — it passes your text to our AI providers and returns their response.</p>
     </section>
 
     <section>
       <div class="sec-no">Section 04</div>
+      <h2>What stays on your device</h2>
+      <ul>
+        <li><strong>Your case history and verdicts</strong> — stored locally on your iPhone.</li>
+        <li><strong>Your ticket balance and unlocks</strong> — stored in your private iCloud (CloudKit), readable only by you through your Apple ID. We cannot access your private iCloud data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="sec-no">Section 05</div>
       <h2>Third parties</h2>
-      <p><strong>Anthropic (Claude API).</strong> Generates judge verdicts from the case text you submit. Anthropic processes this text to return a response, subject to their own privacy practices.</p>
+      <p><strong>Anthropic (Claude).</strong> Generates judge verdicts from the case text you submit, subject to Anthropic's own privacy practices.</p>
+      <p><strong>Google (Gemini).</strong> Generates the judges' quick in-conversation reactions and converts attached screenshots to text, subject to Google's own privacy practices.</p>
+      <p><strong>Cloudflare.</strong> Hosts the relay infrastructure that carries requests between the app and our AI providers.</p>
       <p><strong>Apple.</strong> Handles all purchases through the App Store and syncs your private data through iCloud. We never see your payment details — Apple keeps those entirely on their side.</p>
       <p>Nobody else. No analytics companies, no ad networks, no data brokers.</p>
     </section>
 
     <section>
-      <div class="sec-no">Section 05</div>
+      <div class="sec-no">Section 06</div>
       <h2>Purchases &amp; refunds</h2>
-      <p>Verdict tickets are consumable in-app purchases processed by Apple. Refund requests go through Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+      <p>Verdict tickets and judge unlocks are in-app purchases processed by Apple. Refund requests go through Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
     </section>
 
     <section>
-      <div class="sec-no">Section 06</div>
+      <div class="sec-no">Section 07</div>
       <h2>Deleting your data</h2>
       <p>Delete the app and everything stored on your device goes with it. To clear data synced to your private iCloud, email us and we'll walk you through it — or manage your iCloud storage directly in iOS Settings.</p>
     </section>
 
     <section>
-      <div class="sec-no">Section 07</div>
+      <div class="sec-no">Section 08</div>
       <h2>Children</h2>
       <p>Am I Tripping?! is not directed at children under 13, and we do not knowingly collect information from them.</p>
     </section>
 
     <section>
-      <div class="sec-no">Section 08</div>
+      <div class="sec-no">Section 09</div>
       <h2>Changes to this policy</h2>
       <p>If this policy changes, we'll update this page and the date stamped at the top. Material changes will be flagged inside the app.</p>
     </section>
 
     <section>
-      <div class="sec-no">Section 09</div>
+      <div class="sec-no">Section 10</div>
       <h2>Contact</h2>
       <p>Questions about your privacy? Email <a href="mailto:trippingapp.help@gmail.com">trippingapp.help@gmail.com</a>.</p>
     </section>
