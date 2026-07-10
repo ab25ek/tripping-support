@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Am I Tripping?! — Support</title>
+<meta name="description" content="Support for Am I Tripping?! — the app where AI judges settle your drama.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #241A3D;
+    --paper: #F3F0FA;
+    --card: #FFFFFF;
+    --gold: #C9962E;
+    --hot: #E4405F;
+    --muted: #6E6584;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+  body {
+    font-family: 'Archivo', sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.6;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 0 24px; }
+
+  header {
+    padding: 72px 0 48px;
+    text-align: center;
+    border-bottom: 2px solid var(--ink);
+  }
+  .eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-family: 'Instrument Serif', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(42px, 8vw, 64px);
+    line-height: 1.05;
+  }
+  header p {
+    margin-top: 16px;
+    color: var(--muted);
+    font-size: 17px;
+  }
+
+  .contact {
+    margin: 40px auto 0;
+    display: inline-block;
+    background: var(--ink);
+    color: var(--paper);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    transition: transform 0.15s ease;
+  }
+  .contact:hover { transform: translateY(-2px); }
+  .contact:focus-visible { outline: 3px solid var(--hot); outline-offset: 3px; }
+  .contact span { color: var(--gold); }
+
+  main { padding: 56px 0 40px; }
+  .docket-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+
+  .case {
+    background: var(--card);
+    border: 1.5px solid var(--ink);
+    border-radius: 12px;
+    padding: 24px 26px;
+    margin-bottom: 20px;
+    position: relative;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+  .case-no {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--hot);
+    margin-bottom: 8px;
+  }
+  .case h2 {
+    font-family: 'Instrument Serif', serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+  .verdict {
+    display: flex;
+    gap: 10px;
+    align-items: baseline;
+  }
+  .verdict .stamp {
+    flex-shrink: 0;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--gold);
+    border: 1.5px solid var(--gold);
+    border-radius: 4px;
+    padding: 2px 8px;
+    transform: rotate(-2deg);
+  }
+  .verdict p { font-size: 15.5px; color: var(--ink); }
+  .verdict a { color: var(--hot); font-weight: 600; }
+
+  footer {
+    border-top: 2px solid var(--ink);
+    padding: 32px 0 56px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  footer a { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Support · The Help Desk Is In Session</div>
+    <h1>Am I Tripping?!</h1>
+    <p>Something not working? Purchase acting up? State your case below —<br>or take it straight to the clerk.</p>
+    <a class="contact" href="mailto:trippingapp.help@gmail.com">Email support · <span>trippingapp.help@gmail.com</span></a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="docket-label">Today's Docket — Frequently Filed Cases</div>
+
+    <div class="case">
+      <div class="case-no">Case No. 001</div>
+      <h2>I paid, but my tickets never showed up.</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>Force-quit the app and reopen it — purchases usually land within a minute. Still missing after 10 minutes? Email us with your Apple receipt and we'll make it right.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-no">Case No. 002</div>
+      <h2>I got a new phone. Where did my tickets go?</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>Your balance is tied to your Apple ID via iCloud. Sign in to the same Apple ID on your new device, open the app, and your tickets follow you.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-no">Case No. 003</div>
+      <h2>Can I get a refund?</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>All purchases go through Apple, so refunds do too. Request one at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a> — Apple reviews and decides directly.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-no">Case No. 004</div>
+      <h2>Who can see my drama?</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>Just you and the judges. There's no feed, no accounts, no public anything. Your cases stay on your device and your private iCloud. Nobody else's business.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-no">Case No. 005</div>
+      <h2>How do I delete my data?</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>Delete the app to remove everything stored on your device. Want your iCloud-synced data cleared too? Email us and we'll walk you through it.</p>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-no">Case No. 006</div>
+      <h2>The judge's verdict never loaded.</h2>
+      <div class="verdict">
+        <span class="stamp">Verdict</span>
+        <p>Check your connection and try again — your ticket isn't spent until a verdict is delivered. If a ticket was deducted without a verdict, email us and we'll restore it.</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Court adjourned? Not quite. Reach the clerk anytime:<br>
+    <a href="mailto:trippingapp.help@gmail.com">trippingapp.help@gmail.com</a></p>
+    <p style="margin-top:16px;">© 2026 Am I Tripping?! · All rulings final-ish.</p>
+  </div>
+</footer>
+
+</body>
+</html>
